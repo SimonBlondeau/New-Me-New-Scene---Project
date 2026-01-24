@@ -32,7 +32,7 @@ For my last year 2025 recap scene I added a picture to describe the times that m
 ## Description of 2026 goals
 My goals for 2026 is to ofcourse to the best of my ability get good grades, then get my license which I am close to with already having my learners permit. Throught the year I want to increase my strength in all my lifts in the weight room, I want to spend more time doing fun activities with my family and lastly become faster during this upcoming track season. 
 Write a description of what you included in your 2026 goals scene (ThisYear)
-## Scene API Usage
 I included a pictures of an A+ signifying what my grades could look like, next was a picture of a fake license showing that I will get mine pretty soon. Next was a picture of a gym body builder influencer showing how strong he is, then a picture with a family together, and lastly a picutre of me getting first in a race last year to show what is going to happen through this years track season.
+## Scene API Usage
 Describe how you were able to use the various methods from the Scene API to create your animation. 
 I used Scene API methods to create different parts of my animation, such as title screens, image slides, and end screens. I used drawText and drawImage to display text and pictures, and pause to control how long each scene stayed on screen. I also changed text styles using methods like setTextColor and setTextHeight, and added background music using playSound. These methods helped my animation flow smoothly from start to finish.
